@@ -46,7 +46,7 @@
         <jakarta.validation-api.version>3.1.1</jakarta.validation-api.version>
         <java.version>25</java.version>
         <keycloak.version>26.0.13</keycloak.version>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
         <mapstruct.version>1.6.3</mapstruct.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
@@ -54,10 +54,10 @@
         <org.openapi-generator-maven-plugin.version>7.28.0</org.openapi-generator-maven-plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <resilience4j-spring-boot3.version>2.4.0</resilience4j-spring-boot3.version>
-        <resteasy.version>7.0.6.Final</resteasy.version>
+        <resteasy.version>7.0.7.Final</resteasy.version>
         <revision>1.0-SNAPSHOT</revision>
         <spotless.version>3.12.0</spotless.version>
-        <springdoc-openapi-starter-webmvc-ui.version>3.2.1</springdoc-openapi-starter-webmvc-ui.version>
+        <springdoc-openapi-starter-webmvc-ui.version>3.3.0</springdoc-openapi-starter-webmvc-ui.version>
         <swagger-annotations.version>3.0.0</swagger-annotations.version>
         <testcontainers-keycloak.version>4.4.1</testcontainers-keycloak.version>
         <testcontainers.version>1.21.4</testcontainers.version>
